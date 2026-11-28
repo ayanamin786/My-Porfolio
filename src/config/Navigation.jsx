@@ -9,7 +9,7 @@ import AdminProjects from "../pages/AdminProjects";
 import ProtectedRoute from "../Components/ProtectedRoute";
 import Contact from "../pages/Contact";
 import AdminContacts from "../pages/AdminContacts";
-
+import NotFound from "./Error404";
 
 const Navigation = () => {
 return(
@@ -20,7 +20,7 @@ return(
     <Route path="/about" element={<About/>} />
     <Route path="/services" element={<Services/>} />
     <Route path="/skills" element={<Skills/>} />
-  
+  <Route path="*" element={<NotFound/>} />
   <Route path="/projects" element={<Projects />} />
 
 <Route path="/admin/login" element={<AdminLogin />} />
