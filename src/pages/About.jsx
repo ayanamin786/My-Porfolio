@@ -45,7 +45,7 @@ export default function About() {
     
     
 
-      <main className="bg-[#050505] text-white">
+      <main className="dark-theme-page bg-[#050505] text-white">
 <Navbar/>
          {/* Hero Section */}
 

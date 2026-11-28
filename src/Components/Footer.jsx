@@ -15,7 +15,7 @@ export default function Footer() {
 
    return (
 
-      <footer className="bg-[#050505] text-white">
+      <footer className="site-footer bg-[#050505] text-white">
 
          <div className="mx-auto max-w-7xl px-5 pt-16 pb-6 sm:px-8 lg:px-12">
 
@@ -93,6 +93,18 @@ export default function Footer() {
                      <li>
                         <NavLink to="/about" className="transition hover:text-[#00B8E8]">
                            About Me
+                        </NavLink>
+                     </li>
+
+                       <li>
+                        <NavLink to="/services" className="transition hover:text-[#00B8E8]">
+                           Services
+                        </NavLink>
+                     </li>
+
+                     <li>
+                        <NavLink to="/skills" className="transition hover:text-[#00B8E8]">
+                           Skills
                         </NavLink>
                      </li>
 

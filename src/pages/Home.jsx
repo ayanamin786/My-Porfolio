@@ -7,12 +7,14 @@ const HomePage = () => {
 
 return(
     <>
+    <div className="dark-theme-page">
     <Navbar/>
       <main className="pt-[76px]">
             <Hero/>
          </main>
          <Projects/>
          <Footer/>
+    </div>
 
     </>
 )

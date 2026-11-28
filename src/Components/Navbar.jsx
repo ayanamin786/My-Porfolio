@@ -11,6 +11,7 @@ export default function Navbar() {
       { name: "Home", path: "/", end: true },
       { name: "About", path: "/about" },
       { name: "Services", path: "/services" },
+      { name: "Skills", path: "/skills" },
       { name: "Projects", path: "/projects" },
       { name: "Contact", path: "/contact" },
    ];
@@ -50,7 +51,7 @@ export default function Navbar() {
                         Ayan<span className="text-blue-400">.</span>
                      </span>
                      <span className="text-[10px] font-medium uppercase tracking-[2px] text-slate-500">
-                        Developer
+                        Abro
                      </span>
                   </div>
                </NavLink>

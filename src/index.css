@@ -1,1 +1,47 @@
 @import "tailwindcss";
+
+@keyframes toastEnter {
+  0% {
+    opacity: 0;
+    transform: translateX(100px) scale(0.92);
+    filter: blur(8px);
+  }
+
+  70% {
+    opacity: 1;
+    transform: translateX(-6px) scale(1.02);
+    filter: blur(0);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes toastProgress {
+  from {
+    transform: scaleX(1);
+  }
+
+  to {
+    transform: scaleX(0);
+  }
+}
+
+.premium-toast {
+  animation: toastEnter 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+  transform-origin: right center;
+}
+
+.toast-progress {
+  transform-origin: left;
+  animation: toastProgress 5s linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .premium-toast,
+  .toast-progress {
+    animation: none;
+  }
+}
