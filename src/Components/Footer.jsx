@@ -119,6 +119,9 @@ export default function Footer() {
                            Contact
                         </NavLink>
                      </li>
+                     <li>
+                     <NavLink to="/admin" >Admin</NavLink>
+                     </li>
 
                   </ul>
 
@@ -145,6 +148,7 @@ export default function Footer() {
                      Contact Me
                      <span></span>
                   </NavLink>
+                  
 
                </div>
 
@@ -164,7 +168,7 @@ export default function Footer() {
 
                <p className="text-sm text-gray-500">
                   Designed & Built with <span className="text-[#00B8E8]">♥</span> by Ayan
-                  <NavLink to="/admin" >admin</NavLink>
+                  
                </p>
 
             </div>
