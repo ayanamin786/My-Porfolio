@@ -37,7 +37,8 @@ export default function Hero() {
     
     </div>
     <div className="hidden lg:mt-0 lg:col-span-5 lg:flex lg:items-center relative bottom-10 bg-black mx-auto" >
-      <img data-aos="fade-left" src="https://lens.usercontent.google.com/image?vsrid=CJfc6brb0_mxJxABGAEiEN2zx0G3pPr5Zl0dKYLdnoMyggEiAndlKAJCdAoubGZlLWR1bW15OjRiZWRlODdkLTA4ZWQtNGI5NS1hMmRlLTc1MmE0OWUyYmQzMRJCCkAvYm5zL3dlL2Jvcmcvd2UvYm5zL2xlbnMtZnJvbnRlbmQtYXBpL3Byb2QubGVucy1mcm9udGVuZC1hcGkvMjMwWgQKAndlOPDU5aLw2ZgDSABQAGCy-vbXwfyQzBF4AIABAA" alt="Developer portrait" className="w-full max-w-md h-[420px] object-cover rounded-xl" />
+      <img data-aos="fade-left" src="
+            https://media.githubusercontent.com/avatars/64499954?orig=1&token=B4EGGLSEW4YCYEN644BY3MDLEOMNC" alt="Developer portrait" className="w-full max-w-md h-[420px] object-cover rounded-xl" />
     </div>
   </div>
 </section>
